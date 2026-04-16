@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+
+<project name="CFG" basedir=".">
+
+	<description>
+		Make context-free grammar rules.
+	</description>
+	
+	<target name="rules-all" description="make rules">
+		<xslt in="xml/all.xml" out="xsl/all.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+
+	<target name="rules-list" description="make rules">
+		<xslt in="xml/list.xml" out="xsl/list.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+	
+	<target name="rules-nouns" description="make rules">
+		<xslt in="xml/nouns.xml" out="xsl/nouns.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+	
+	<target name="rules-conjunction" description="make rules">
+		<xslt in="xml/conjunction.xml" out="xsl/conjunction.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+	
+	<target name="rules-dates" description="make rules">
+		<xslt in="xml/dates.xml" out="xsl/dates.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+	
+	<target name="rules-early" description="make rules">
+		<xslt in="xml/early.xml" out="xsl/early.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+	
+	<target name="rules-early-verbs" description="make rules">
+		<xslt in="xml/early-verbs.xml" out="xsl/early-verbs.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+	
+	<target name="rules-posession" description="make rules">
+		<xslt in="xml/posession.xml" out="xsl/posession.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+	
+	<target name="rules-pp" description="make rules">
+		<xslt in="xml/pp.xml" out="xsl/pp.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+	
+	<target name="rules-verbs" description="make rules">
+		<xslt in="xml/verbs.xml" out="xsl/verbs.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+	
+	<target name="rules-sentence" description="make rules">
+		<xslt in="xml/sentence.xml" out="xsl/sentence.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+	
+	<target name="rules-det" description="make rules">
+		<xslt in="xml/det.xml" out="xsl/det.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+	
+	<target name="rules-definitions" description="make rules">
+		<xslt in="xml/definitions.xml" out="xsl/definitions.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+	
+	<target name="rules-of" description="make rules">
+		<xslt in="xml/of.xml" out="xsl/of.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+	
+	<target name="rules-description" description="make rules">
+		<xslt in="xml/description.xml" out="xsl/description.xsl" style="../xsl/make-rules.xsl" force="yes"/>
+	</target>
+
+</project>

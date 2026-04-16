@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+
+<project name="CFG" default="parse" basedir=".">
+
+	<description>
+		A Context-free Grammar parser implemented in XSLT.
+	</description>
+
+	<target name="parse" depends="prepare, parse1, parse2, parse3, parse4, parse5, select"/>
+
+	<target name="prepare" description="transform text to XML tokens">
+		<xslt in="../input/DEV-MUC3-0325.xml" out="temp/input.xml" style="../utilities/adjust-types.xsl" force="yes"/>
+	</target>
+
+	<target name="parse1" description="transform text to XML tokens">
+		<xslt in="temp/input.xml" out="temp/p1.xml" style="rules/xsl/early.xsl" force="yes"/>
+	</target>
+
+	<target name="parse2" description="transform text to XML tokens">
+		<xslt in="temp/p1.xml" out="temp/p2.xml" style="rules/xsl/early.xsl" force="yes"/>
+	</target>
+
+	<target name="parse3" description="transform text to XML tokens">
+		<xslt in="temp/p2.xml" out="temp/p3.xml" style="rules/xsl/early.xsl" force="yes"/>
+	</target>
+
+	<target name="parse4" description="transform text to XML tokens">
+		<xslt in="temp/p3.xml" out="temp/p4.xml" style="rules/xsl/det.xsl" force="yes"/>
+	</target>
+
+	<target name="parse5" description="transform text to XML tokens">
+		<xslt in="temp/p4.xml" out="temp/p5.xml" style="rules/xsl/of.xsl" force="yes"/>
+	</target>
+
+	<target name="select" description="extract final parse tree">
+		<xslt in="temp/p5.xml" out="temp/output.xml" style="../utilities/select.xsl" force="yes"/>
+	</target>
+
+	
+	<target name="clean">
+		<delete>
+			<fileset dir="temp" includes="**/*"/>
+		</delete>
+	</target>
+
+</project>

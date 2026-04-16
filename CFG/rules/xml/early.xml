@@ -1,0 +1,69 @@
+<rules>
+
+	<!-- NP : Adjective Noun -->
+	<rule id="11"><left type="NP"/> <right pos="1" type="Adjective"/><right pos="2" type="Noun"/></rule>
+
+	<!-- VP : TO Verb -->
+	<rule id="11"><left type="VP"/> <right pos="1" type="TO"/><right pos="2" type="Verb"/></rule>
+
+	<!-- VP : TO Adverb Verb -->
+	<rule id="12"><left type="VP"/> <right pos="1" type="TO"/><right pos="2" type="Adverb"/><right pos="3" type="Verb"/></rule>
+
+	<!-- Noun : Noun Noun -->
+	<rule id="13"><left type="Noun"/> <right pos="1" type="Noun"/><right pos="2" type="Noun"/></rule>
+
+	<!-- Noun : Name Noun -->
+	<rule id="3"><left type="Noun"/> <right pos="1" type="Name"/><right pos="2" type="Noun"/></rule>
+
+	<!-- Noun : Quantifier Name Noun -->
+	<rule id="3"><left type="Noun"/> <right pos="1" type="Quantifier"/><right pos="2" type="Name"/><right pos="3" type="Noun"/></rule>
+
+	<!-- Adjective : Adjective Adjective -->
+	<rule id="12"><left type="Adjective"/> <right pos="1" type="Adjective"/><right pos="2" type="Adjective"/></rule>
+
+	<!-- Adverb : Adverb Adverb -->
+	<rule id="12"><left type="Adverb"/> <right pos="1" type="Adverb"/><right pos="2" type="Adverb"/></rule>
+
+	<!-- CD : CD CD -->
+	<rule id="14"><left type="CD"/> <right pos="1" type="CD"/><right pos="2" type="CD"/></rule>
+
+	<!-- MEASURE : CD MEASURE -->
+	<rule id="m1"><left type="MEASURE"/> <right pos="1" type="CD"/><right pos="2" type="MEASURE"/></rule>
+
+	<!-- CD : Quantifier CD -->
+	<rule id="14"><left type="CD"/> <right pos="1" type="Quantifier"/><right pos="2" type="CD"/></rule>
+
+	<!-- CD : MONEY CD -->
+	<rule id="15"><left type="CD"/> <right pos="1" type="MONEY"/><right pos="2" type="CD"/></rule>
+
+	<!-- CD : CD PERCENT -->
+	<rule id="16"><left type="CD"/> <right pos="1" type="CD"/><right pos="2" type="PERCENT"/></rule>
+
+	<!-- CD : CD SYM CD -->
+	<rule id="17"><left type="CD"/> <right pos="1" type="CD"/><right pos="2" type="SYM"/><right pos="3" type="CD"/></rule>
+
+	<!-- Noun : MEASURE Noun -->
+	<rule id="5"><left type="Noun"/> <right pos="1" type="MEASURE"/><right pos="2" type="Noun"/></rule>
+
+	<!-- Adjective : Quantifier Adjective -->
+	<rule id="18"><left type="Adjective"/> <right pos="1" type="Quantifier"/><right pos="2" type="Adjective"/></rule>
+
+	<!-- CD : CD TIME -->
+	<rule id="19"><left type="CD"/> <right pos="1" type="CD"/><right pos="2" type="TIME"/></rule>
+
+	<!-- CD : CD Conjunction Quantifier -->
+	<rule id="41"><left type="CD"/> <right pos="1" type="CD"/><right pos="2" type="Conjunction"/><right pos="3" type="Quantifier"/></rule>
+
+	<!-- CD : CD Conjunction CD -->
+	<rule id="42"><left type="CD"/> <right pos="1" type="CD"/><right pos="2" type="Conjunction"/><right pos="3" type="CD"/></rule>
+
+	<!-- Role : Role Role -->
+	<rule id="20"><left type="Role"/> <right pos="1" type="Role"/><right pos="2" type="Role"/></rule>
+
+	<!-- Adjective : Adjective Conjunction Adjective -->
+	<rule id="4"><left type="Adjective"/> <right pos="1" type="Adjective"/><right pos="2" type="Conjunction"/><right pos="3" type="Adjective"/></rule>
+	
+	<!-- Pronoun : Pronoun Adposition Pronoun -->
+	<rule id="2"><left type="Pronoun"/> <right pos="1" type="Pronoun"/><right pos="2" type="Adposition"/><right pos="3" type="Pronoun"/></rule>
+
+</rules>

@@ -1,0 +1,18 @@
+<rules>
+
+	<!-- DNP : Determiner Noun -->
+	<rule id="det-1"><left type="DNP"/> <right pos="1" type="Determiner"/><right pos="2" type="Noun"/></rule>
+
+	<!-- DNP : Determiner Adjective -->
+	<rule id="det-1"><left type="DNP"/> <right pos="1" type="Determiner"/><right pos="2" type="Adjective"/></rule>
+
+	<!-- DNP : Determiner NP -->
+	<rule id="det-2"><left type="DNP"/> <right pos="1" type="Determiner"/><right pos="2" type="NP"/></rule>
+
+	<!-- DNP : Determiner Role -->
+	<rule id="det-2"><left type="DNP"/> <right pos="1" type="Determiner"/><right pos="2" type="Role"/></rule>
+
+	<!-- DNP : Determiner Name -->
+	<rule id="det-3"><left type="DNP"/> <right pos="1" type="Determiner"/><right pos="2" type="Name"/></rule>
+
+</rules>

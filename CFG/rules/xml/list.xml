@@ -1,0 +1,79 @@
+<rules>
+
+	<!-- LISTEND : Noun Conjunction Noun -->
+	<rule id="l1"><left type="LISTEND"/> <right pos="1" type="Noun"/><right pos="2" type="Conjunction"/><right pos="3" type="Noun"/></rule>
+
+	<!-- LISTEND : Noun Conjunction NP -->
+	<rule id="l1"><left type="LISTEND"/> <right pos="1" type="Noun"/><right pos="2" type="Conjunction"/><right pos="3" type="NP"/></rule>
+
+	<!-- LISTEND : Noun Conjunction DNP -->
+	<rule id="l1"><left type="LISTEND"/> <right pos="1" type="Noun"/><right pos="2" type="Conjunction"/><right pos="3" type="DNP"/></rule>
+
+	<!-- LISTEND : NP Conjunction Noun -->
+	<rule id="l1"><left type="LISTEND"/> <right pos="1" type="NP"/><right pos="2" type="Conjunction"/><right pos="3" type="Noun"/></rule>
+
+	<!-- LISTEND : Name Conjunction Name -->
+	<rule id="x1"><left type="LISTEND"/> <right pos="1" type="Name"/><right pos="2" type="Conjunction"/><right pos="3" type="Name"/></rule>
+
+	<!-- LISTEND : Name Conjunction Noun -->
+	<rule id="x1"><left type="LISTEND"/> <right pos="1" type="Name"/><right pos="2" type="Conjunction"/><right pos="3" type="Noun"/></rule>
+
+	<!-- LISTEND : Name Conjunction PNP -->
+	<rule id="x1"><left type="LISTEND"/> <right pos="1" type="Name"/><right pos="2" type="Conjunction"/><right pos="3" type="PNP"/></rule>
+
+	<!-- LISTEND : Name Conjunction DNP -->
+	<rule id="x1"><left type="LISTEND"/> <right pos="1" type="Name"/><right pos="2" type="Conjunction"/><right pos="3" type="DNP"/></rule>
+
+	<!-- LISTEND : DNP Conjunction Name -->
+	<rule id="x1"><left type="LISTEND"/> <right pos="1" type="DNP"/><right pos="2" type="Conjunction"/><right pos="3" type="Name"/></rule>
+
+	<!-- LISTEND : DNP Conjunction NP -->
+	<rule id="x1"><left type="LISTEND"/> <right pos="1" type="DNP"/><right pos="2" type="Conjunction"/><right pos="3" type="NP"/></rule>
+
+	<!-- LISTEND : DNP Conjunction DNP -->
+	<rule id="x1"><left type="LISTEND"/> <right pos="1" type="DNP"/><right pos="2" type="Conjunction"/><right pos="3" type="DNP"/></rule>
+
+
+	<!-- LISTEND : LISTPART Conjunction Name -->
+	<rule id="x1"><left type="LISTEND"/> <right pos="1" type="LISTPART"/><right pos="2" type="Conjunction"/><right pos="3" type="Name"/></rule>
+
+	<!-- LISTEND : LISTPART Conjunction Noun -->
+	<rule id="x1"><left type="LISTEND"/> <right pos="1" type="LISTPART"/><right pos="2" type="Conjunction"/><right pos="3" type="Noun"/></rule>
+
+	<!-- LISTEND : LISTPART Conjunction PNP -->
+	<rule id="x1"><left type="LISTEND"/> <right pos="1" type="LISTPART"/><right pos="2" type="Conjunction"/><right pos="3" type="PNP"/></rule>
+
+	<!-- LISTEND : LISTPART Conjunction NP -->
+	<rule id="x1"><left type="LISTEND"/> <right pos="1" type="LISTPART"/><right pos="2" type="Conjunction"/><right pos="3" type="NP"/></rule>
+
+	<!-- LISTEND : LISTPART Conjunction DNP -->
+	<rule id="x1"><left type="LISTEND"/> <right pos="1" type="LISTPART"/><right pos="2" type="Conjunction"/><right pos="3" type="DNP"/></rule>
+
+
+	<!-- LISTPART : Noun COMMA -->
+	<rule id="x2"><left type="LISTPART"/> <right pos="1" type="Noun"/><right pos="2" type="COMMA"/></rule>
+
+	<!-- LISTPART : Name COMMA -->
+	<rule id="x2"><left type="LISTPART"/> <right pos="1" type="Name"/><right pos="2" type="COMMA"/></rule>
+
+	<!-- LISTPART : DNP COMMA -->
+	<rule id="x2"><left type="LISTPART"/> <right pos="1" type="DNP"/><right pos="2" type="COMMA"/></rule>
+
+	<!-- LISTPART : NP COMMA -->
+	<rule id="x2"><left type="LISTPART"/> <right pos="1" type="NP"/><right pos="2" type="COMMA"/></rule>
+
+	<!-- LISTPART : PNP COMMA -->
+	<rule id="x2"><left type="LISTPART"/> <right pos="1" type="PNP"/><right pos="2" type="COMMA"/></rule>
+
+	<!-- LISTPART : LISTPART LISTPART -->
+	<rule id="x2"><left type="LISTPART"/> <right pos="1" type="LISTPART"/><right pos="2" type="LISTPART"/></rule>
+	
+	
+	<!-- LIST : LISTPART LISTEND -->
+	<rule id="x2"><left type="LIST"/> <right pos="1" type="LISTPART"/><right pos="2" type="LISTEND"/></rule>
+	
+	<!-- LIST : LISTPART LIST -->
+	<rule id="x2"><left type="LIST"/> <right pos="1" type="LISTPART"/><right pos="2" type="LIST"/></rule>
+	
+
+</rules>

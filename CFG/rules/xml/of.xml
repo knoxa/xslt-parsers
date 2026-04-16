@@ -1,0 +1,85 @@
+<rules>
+
+	<!-- NP : NP OF NP -->
+	<rule id="of-1"><left type="NP"/> <right pos="1" type="NP"/><right pos="2" type="OF"/><right pos="3" type="NP"/></rule>
+
+	<!-- NP : Noun OF Noun -->
+	<rule id="of-2"><left type="NP"/> <right pos="1" type="Noun"/><right pos="2" type="OF"/><right pos="3" type="Noun"/></rule>
+
+	<!-- NP : Adjective OF Noun -->
+	<rule id="of-2a"><left type="NP"/> <right pos="1" type="Adjective"/><right pos="2" type="OF"/><right pos="3" type="Noun"/></rule>
+
+	<!-- NP : Noun OF Noun -->
+	<rule id="of-2"><left type="NP"/> <right pos="1" type="Noun"/><right pos="2" type="OF"/><right pos="3" type="Noun"/></rule>
+
+	<!-- NP : CD OF Noun -->
+	<rule id="of-3"><left type="NP"/> <right pos="1" type="CD"/><right pos="2" type="OF"/><right pos="3" type="Noun"/></rule>
+
+	<!-- NP : Noun OF CD -->
+	<rule id="of-3"><left type="NP"/> <right pos="1" type="Noun"/><right pos="2" type="OF"/><right pos="3" type="CD"/></rule>
+
+	<!-- DNP : DNP OF CD -->
+	<rule id="of-3"><left type="DNP"/> <right pos="1" type="DNP"/><right pos="2" type="OF"/><right pos="3" type="CD"/></rule>
+
+	<!-- NP : Noun OF NP -->
+	<rule id="of-4"><left type="NP"/> <right pos="1" type="Noun"/><right pos="2" type="OF"/><right pos="3" type="NP"/></rule>
+
+	<!-- NP : Noun OF DNP -->
+	<rule id="of-4"><left type="NP"/> <right pos="1" type="Noun"/><right pos="2" type="OF"/><right pos="3" type="DNP"/></rule>
+
+	<!-- NP : Noun OF PNP -->
+	<rule id="of-4"><left type="NP"/> <right pos="1" type="Noun"/><right pos="2" type="OF"/><right pos="3" type="PNP"/></rule>
+
+	<!-- NP : Noun OF Name -->
+	<rule id="of-4"><left type="NP"/> <right pos="1" type="Noun"/><right pos="2" type="OF"/><right pos="3" type="Name"/></rule>
+
+
+	<!-- NP : Pronoun OF DNP -->
+	<rule id="of-4"><left type="NP"/> <right pos="1" type="Pronoun"/><right pos="2" type="OF"/><right pos="3" type="DNP"/></rule>
+
+	<!-- NP : Determiner OF DNP -->
+	<rule id="of-4x"><left type="NP"/> <right pos="1" type="Determiner"/><right pos="2" type="OF"/><right pos="3" type="DNP"/></rule>
+
+	<!-- NP : Pronoun OF NP -->
+	<rule id="of-4"><left type="NP"/> <right pos="1" type="Pronoun"/><right pos="2" type="OF"/><right pos="3" type="NP"/></rule>
+
+ 
+	<!-- NP : NP OF Name -->
+	<rule id="of-5"><left type="NP"/> <right pos="1" type="NP"/><right pos="2" type="OF"/><right pos="3" type="Name"/></rule>
+ 
+	<!-- NP : NP OF Noun -->
+	<rule id="of-5"><left type="NP"/> <right pos="1" type="NP"/><right pos="2" type="OF"/><right pos="3" type="Noun"/></rule>
+ 
+	<!-- NP : NP OF DNP -->
+	<rule id="of-5"><left type="NP"/> <right pos="1" type="NP"/><right pos="2" type="OF"/><right pos="3" type="DNP"/></rule>
+
+
+	<!-- PP : PP OF NP -->
+	<rule id="of-5"><left type="PP"/> <right pos="1" type="PP"/><right pos="2" type="OF"/><right pos="3" type="NP"/></rule>
+
+	<!-- DNP : DNP OF DNP -->
+	<rule id="of-5"><left type="DNP"/> <right pos="1" type="DNP"/><right pos="2" type="OF"/><right pos="3" type="DNP"/></rule>
+
+	<!-- DNP : DNP OF PNP -->
+	<rule id="of-5"><left type="DNP"/> <right pos="1" type="DNP"/><right pos="2" type="OF"/><right pos="3" type="PNP"/></rule>
+
+	<!-- DNP : DNP OF Name -->
+	<rule id="of-5"><left type="DNP"/> <right pos="1" type="DNP"/><right pos="2" type="OF"/><right pos="3" type="Name"/></rule>
+
+	<!-- DNP : DNP OF Noun -->
+	<rule id="of-5"><left type="DNP"/> <right pos="1" type="DNP"/><right pos="2" type="OF"/><right pos="3" type="Noun"/></rule>
+
+	<!-- DNP : DNP OF NP -->
+	<rule id="of-5"><left type="DNP"/> <right pos="1" type="DNP"/><right pos="2" type="OF"/><right pos="3" type="NP"/></rule>
+
+	<!-- Name : Role OF DNP -->
+	<rule id="of-5"><left type="Name"/> <right pos="1" type="Role"/><right pos="2" type="OF"/><right pos="3" type="DNP"/></rule>
+
+	<!-- Name : Role OF Name -->
+	<rule id="of-5"><left type="Name"/> <right pos="1" type="Role"/><right pos="2" type="OF"/><right pos="3" type="Name"/></rule>
+
+
+	<!-- PNP : PNP OF DNP -->
+	<rule id="of-5"><left type="PNP"/> <right pos="1" type="PNP"/><right pos="2" type="OF"/><right pos="3" type="DNP"/></rule>
+
+</rules>
