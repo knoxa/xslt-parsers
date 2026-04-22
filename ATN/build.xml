@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+
+<project name="Associate Network Parser" default="test" basedir=".">
+
+	<description>
+		An Associative Network Parser based on XSL Transforms.
+	</description>
+
+	<target name="test" depends="npvp, of"/>
+
+	<target name="npvp" description="transform text to XML tokens">
+		<xslt in="../input/DEV-MUC3-0325.xml" out="temp/np.xml" style="rules/net-npvp.xsl" force="yes">
+		</xslt>
+	</target>
+
+	<target name="of" description="transform text to XML tokens">
+		<xslt in="temp/np.xml" out="temp/of.xml" style="rules/net-of.xsl" force="yes">
+		</xslt>
+	</target>
+
+	<target name="XofY" description="transform text to XML tokens">
+		<xslt in="temp/np.xml" out="temp/xofy.xml" style="rules/net-xofy.xsl" force="yes">
+		</xslt>
+	</target>
+
+	<target name="list" description="transform text to XML tokens">
+		<xslt in="temp/of.xml" out="temp/list.xml" style="rules/net-list.xsl" force="yes">
+		</xslt>
+	</target>
+
+</project>
