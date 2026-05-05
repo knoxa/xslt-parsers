@@ -84,7 +84,7 @@ Verb	-> Adverb, Verb, and-verb
 	<xsl:apply-templates select="following-sibling::nlp:token[1]" mode="Noun"/>
 	<xsl:if test="preceding-sibling::nlp:token[1][nlp:lemma = 'the' or nlp:lemma = 'and']">
 		<flag:finish pos="{@end}">
-			<flag:lemma penn="{nlp:lemma[1]/@penn}" pos="NP"><xsl:value-of select="nlp:lemma[1]"/></flag:lemma>
+			<flag:lemma penn="{nlp:lemma[1]/@penn}" type="NP"><xsl:value-of select="nlp:lemma[1]"/></flag:lemma>
 		</flag:finish>
 	</xsl:if>
 	<xsl:if test="nlp:lemma/@penn = 'CD' or nlp:lemma = 'one'">
@@ -145,7 +145,7 @@ Verb	-> Adverb, Verb, and-verb
 	 <xsl:if test="nlp:lemma/@penn = 'CD'">
 	 </xsl:if>
 	<flag:finish pos="{@end}">
-		<flag:lemma penn="{nlp:lemma[1]/@penn}" pos="NP"><xsl:copy-of select="nlp:lemma[1]/@type"/><xsl:value-of select="nlp:lemma[1]"/></flag:lemma>
+		<flag:lemma penn="{nlp:lemma[1]/@penn}" type="NP"><xsl:copy-of select="nlp:lemma[1]/@type"/><xsl:value-of select="nlp:lemma[1]"/></flag:lemma>
 	</flag:finish>
 </xsl:template>
 
@@ -172,7 +172,7 @@ Verb	-> Adverb, Verb, and-verb
 
 <xsl:template match="nlp:token[nlp:lemma/@type = 'Adjective'][following-sibling::nlp:token[1][nlp:lemma/@penn = 'SYM'][string-length(translate(nlp:lemma[1], '.,;:', '')) = 0]]" mode="Noun">
 	<flag:finish pos="{@end}">
-		<flag:lemma penn="{nlp:lemma[1]/@penn}" pos="NP"><xsl:value-of select="nlp:lemma[1]"/></flag:lemma>
+		<flag:lemma penn="{nlp:lemma[1]/@penn}" type="NP"><xsl:value-of select="nlp:lemma[1]"/></flag:lemma>
 	</flag:finish>
 </xsl:template>
 
@@ -183,14 +183,14 @@ Verb	-> Adverb, Verb, and-verb
 	<xsl:apply-templates select="following-sibling::nlp:token[1]" mode="and-verb"/>
 	<xsl:apply-templates select="following-sibling::nlp:token[1]" mode="that"/>
 	<flag:finish pos="{@end}">
-		<flag:lemma penn="{nlp:lemma[1]/@penn}" pos="VP"><xsl:value-of select="nlp:lemma[1]"/></flag:lemma>
+		<flag:lemma penn="{nlp:lemma[1]/@penn}" type="VP"><xsl:value-of select="nlp:lemma[1]"/></flag:lemma>
 	</flag:finish>
 </xsl:template>
 
 
 <xsl:template match="nlp:token[nlp:lemma = 'that']" mode="that">
 	<flag:finish pos="{@end}">
-		<flag:lemma penn="{preceding-sibling::nlp:token[1]/nlp:lemma[1]/@penn}" pos="VP"><xsl:value-of select="preceding-sibling::nlp:token[1]/nlp:lemma[1]"/></flag:lemma>
+		<flag:lemma penn="{preceding-sibling::nlp:token[1]/nlp:lemma[1]/@penn}" type="VP"><xsl:value-of select="preceding-sibling::nlp:token[1]/nlp:lemma[1]"/></flag:lemma>
 	</flag:finish>
 </xsl:template>
 
@@ -207,7 +207,7 @@ Verb	-> Adverb, Verb, and-verb
 	<xsl:apply-templates select="following-sibling::nlp:token[1]" mode="Adverb"/>
 	<xsl:if test="preceding-sibling::nlp:token[1][nlp:lemma/@type = 'Verb' or nlp:lemma/@type = 'Adverb']">
 	<flag:finish pos="{@end}">
-		<flag:lemma penn="{preceding-sibling::nlp:token[nlp:lemma/@type = 'Verb'][1]/nlp:lemma[1]/@penn}" pos="VP"><xsl:value-of select="preceding-sibling::nlp:token[nlp:lemma/@type = 'Verb'][1]/nlp:lemma[1]"/></flag:lemma>
+		<flag:lemma penn="{preceding-sibling::nlp:token[nlp:lemma/@type = 'Verb'][1]/nlp:lemma[1]/@penn}" type="VP"><xsl:value-of select="preceding-sibling::nlp:token[nlp:lemma/@type = 'Verb'][1]/nlp:lemma[1]"/></flag:lemma>
 	</flag:finish>
 	</xsl:if>
 </xsl:template>

@@ -29,7 +29,7 @@
 <xsl:template match="nlp:token[nlp:lemma/@type = 'Noun']" mode="itemN">
 	<xsl:if test="preceding-sibling::nlp:token[1]/nlp:lemma = 'and'">
 	<flag:finish pos="{@end}">
-		<flag:lemma pos="Noun"/>
+		<flag:lemma type="Noun"/>
 	</flag:finish>
 	</xsl:if>
 	<xsl:apply-imports/>
@@ -38,7 +38,7 @@
 <xsl:template match="nlp:token[nlp:lemma/@type = 'NP']" mode="itemN">
 	<xsl:if test="preceding-sibling::nlp:token[1]/nlp:lemma = 'and'">
 	<flag:finish pos="{@end}">
-		<flag:lemma pos="NP"/>
+		<flag:lemma type="NP"/>
 	</flag:finish>
 	</xsl:if>
 	<xsl:apply-imports/>

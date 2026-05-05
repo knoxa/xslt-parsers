@@ -81,7 +81,7 @@
 <xsl:template match="nlp:token[nlp:lemma[@type = 'NP' or @type = 'Noun']]" mode="y">
 	<xsl:param name="lemma" select="./nlp:lemma[1]"/>
 	<flag:finish pos="{@end}">
-		<flag:lemma type="{$lemma/@type}" pos="NP"><xsl:value-of select="$lemma"/></flag:lemma>
+		<flag:lemma type="{$lemma/@type}"><xsl:value-of select="$lemma"/></flag:lemma>
 	</flag:finish>
 	<xsl:apply-templates select="following-sibling::nlp:token[1]" mode="of">
 		<xsl:with-param name="lemma" select="$lemma"/>
@@ -96,7 +96,7 @@
 	<xsl:param name="lemma" select="./nlp:lemma[1]"/>
 	<xsl:if test="preceding-sibling::nlp:token[1]/nlp:lemma = 'and'">
 	<flag:finish pos="{@end}">
-		<flag:lemma pos="NP"><xsl:value-of select="$lemma"/></flag:lemma>
+		<flag:lemma type="NP"><xsl:value-of select="$lemma"/></flag:lemma>
 	</flag:finish>
 	</xsl:if>
 	<xsl:apply-imports/>
