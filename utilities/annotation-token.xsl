@@ -11,7 +11,10 @@
 <xsl:template match="nlp:annotation">
   <token end="{@end}" begin="{@begin}" start="{../nlp:token[@begin = current()/@begin]/@start}" finish="{../nlp:token[@end = current()/@end]/@finish}">
     <surface><xsl:value-of select="@surface"/></surface>
+    <!-- 
     <lemma type="{@type}" penn="{../nlp:token[@end = current()/@end]/nlp:lemma/@penn}"><xsl:value-of select="@lemma"/></lemma>
+     -->
+    <lemma type="{@type}" penn="NN"><xsl:value-of select="@lemma"/></lemma>
    </token>
 </xsl:template>
 
